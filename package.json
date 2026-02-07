@@ -1,0 +1,24 @@
+{
+  "name": "hunting",
+  "version": "1.4.0",
+  "description": "3D Low-Poly Hunting Game",
+  "main": "game.js",
+  "scripts": {
+    "deploy": "wrangler pages deploy . --project-name=hunting"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oahnait43/hunting.git"
+  },
+  "keywords": [
+    "game",
+    "three.js",
+    "hunting",
+    "archery"
+  ],
+  "author": "oahnait43",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
